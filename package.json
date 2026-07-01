@@ -1,0 +1,65 @@
+{
+  "name": "@crazygl/hero-galaxy-tunnel",
+  "version": "0.1.1",
+  "description": "Galaxy Tunnel — A cinematic flythrough — thousands of glowing particles streaming past a virtual camera with velocity trails, bloom, and chromatic vignette. A customizable CrazyGL animated hero section — WebGL, React, drop-in.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./metadata.json": "./metadata.json",
+    "./style.css": "./style.css"
+  },
+  "files": [
+    "dist",
+    "metadata.json",
+    "style.css",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "@crazygl/core": "^0.1.1"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "license": "Apache-2.0",
+  "author": "ybouane",
+  "homepage": "https://crazygl.com/hero/galaxy-tunnel",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/crazygl-com/hero-galaxy-tunnel.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "particles",
+    "tunnel",
+    "cinematic",
+    "flythrough",
+    "bloom",
+    "webgl",
+    "premium",
+    "galaxy-tunnel",
+    "crazygl",
+    "hero",
+    "hero-section",
+    "react",
+    "animation",
+    "ui",
+    "landing-page",
+    "interactive",
+    "frontend",
+    "component",
+    "canvas",
+    "three"
+  ],
+  "bugs": {
+    "url": "https://github.com/crazygl-com/hero-galaxy-tunnel/issues"
+  }
+}

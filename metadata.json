@@ -1,0 +1,259 @@
+{
+  "name": "Galaxy Tunnel",
+  "slug": "galaxy-tunnel",
+  "version": 1,
+  "description": "A cinematic flythrough \u2014 thousands of glowing particles streaming past a virtual camera with velocity trails, bloom, and chromatic vignette.",
+  "dependencies": [],
+  "authorName": "@ybouane",
+  "authorUrl": "https://x.com/ybouane",
+  "tags": [
+    "particles",
+    "tunnel",
+    "cinematic",
+    "flythrough",
+    "bloom",
+    "webgl",
+    "premium"
+  ],
+  "category": "Premium",
+  "featured": true,
+  "poster": "/images/heroes/galaxy-tunnel.png",
+  "install": {
+    "package": "@crazygl/hero-galaxy-tunnel"
+  },
+  "config": {
+    "managedWidth": true,
+    "innerWidth": 1100,
+    "managedHeight": true,
+    "defaultHeight": 760,
+    "styleInheritance": "none",
+    "usesCanvas": true,
+    "usesWebGL": true,
+    "pointerTracking": true,
+    "resizeTracking": true,
+    "interactive": true,
+    "supportsFontCustomization": true,
+    "interactivityModes": [
+      "pointer",
+      "scroll",
+      "none"
+    ],
+    "interactivity": "pointer"
+  },
+  "customizer": {
+    "sections": [
+      {
+        "label": "Content",
+        "fields": [
+          {
+            "id": "contentType",
+            "label": "Content Type",
+            "type": "select",
+            "default": "heading",
+            "options": [
+              {
+                "label": "Heading",
+                "value": "heading"
+              },
+              {
+                "label": "Two Columns",
+                "value": "two-columns"
+              },
+              {
+                "label": "Custom",
+                "value": "custom"
+              }
+            ]
+          },
+          {
+            "id": "heading",
+            "label": "Heading",
+            "type": "text",
+            "default": "Lightspeed.",
+            "showWhen": {
+              "contentType": "heading"
+            }
+          },
+          {
+            "id": "subheading",
+            "label": "Subheading",
+            "type": "textarea",
+            "default": "Ten thousand glowing particles, one camera, no destination.",
+            "showWhen": {
+              "contentType": "heading"
+            }
+          },
+          {
+            "id": "media",
+            "label": "Media",
+            "type": "media",
+            "default": "",
+            "showWhen": {
+              "contentType": "heading"
+            }
+          },
+          {
+            "id": "column1",
+            "label": "Column 1",
+            "type": "node",
+            "default": "<h2>Cinematic flythrough</h2><p>Velocity-streaked particles in real time.</p>",
+            "showWhen": {
+              "contentType": "two-columns"
+            }
+          },
+          {
+            "id": "column2",
+            "label": "Column 2",
+            "type": "node",
+            "default": "<h2>Hardware-bound</h2><p>Single-draw instanced rendering, no overdraw.</p>",
+            "showWhen": {
+              "contentType": "two-columns"
+            }
+          },
+          {
+            "id": "content",
+            "label": "Content",
+            "type": "node",
+            "default": "<h1>Lightspeed.</h1>",
+            "showWhen": {
+              "contentType": "custom"
+            }
+          }
+        ]
+      },
+      {
+        "label": "Style",
+        "fields": [
+          {
+            "id": "backgroundColor",
+            "label": "Background",
+            "type": "color",
+            "default": "#03030a"
+          },
+          {
+            "id": "particleColor",
+            "label": "Particles",
+            "type": "color",
+            "default": "#deeaff"
+          },
+          {
+            "id": "accentColor",
+            "label": "Accent (hot core)",
+            "type": "color",
+            "default": "#f6dca2"
+          },
+          {
+            "id": "fogColor",
+            "label": "Fog",
+            "type": "color",
+            "default": "#0a0a18"
+          },
+          {
+            "id": "particleCount",
+            "label": "Particles",
+            "type": "slider",
+            "default": 3200,
+            "min": 400,
+            "max": 6000,
+            "step": 100
+          },
+          {
+            "id": "speed",
+            "label": "Travel Speed",
+            "type": "slider",
+            "default": 0.65,
+            "min": 0,
+            "max": 3,
+            "step": 0.01
+          },
+          {
+            "id": "spread",
+            "label": "Tunnel Width",
+            "type": "slider",
+            "default": 1,
+            "min": 0.3,
+            "max": 1.5,
+            "step": 0.01
+          },
+          {
+            "id": "trailLength",
+            "label": "Trail Length",
+            "type": "slider",
+            "default": 1.25,
+            "min": 0,
+            "max": 3,
+            "step": 0.01
+          },
+          {
+            "id": "particleSize",
+            "label": "Particle Size",
+            "type": "slider",
+            "default": 0.65,
+            "min": 0.4,
+            "max": 2.5,
+            "step": 0.01
+          },
+          {
+            "id": "bloom",
+            "label": "Bloom",
+            "type": "slider",
+            "default": 0.5,
+            "min": 0,
+            "max": 2.5,
+            "step": 0.01
+          },
+          {
+            "id": "fogDensity",
+            "label": "Fog Density",
+            "type": "slider",
+            "default": 1,
+            "min": 0,
+            "max": 2,
+            "step": 0.01
+          },
+          {
+            "id": "swirl",
+            "label": "Swirl",
+            "type": "slider",
+            "default": 0.54,
+            "min": 0,
+            "max": 1.5,
+            "step": 0.01
+          },
+          {
+            "id": "hueCycle",
+            "label": "Hue Cycle",
+            "type": "slider",
+            "default": 0.25,
+            "min": 0,
+            "max": 1.5,
+            "step": 0.01
+          },
+          {
+            "id": "hotProbability",
+            "label": "Hot Particles %",
+            "type": "slider",
+            "default": 0.15,
+            "min": 0,
+            "max": 0.6,
+            "step": 0.005
+          }
+        ]
+      },
+      {
+        "label": "Typography",
+        "fields": [
+          {
+            "id": "headingFontFamily",
+            "label": "Heading Font",
+            "type": "font",
+            "default": "Inherit",
+            "showWhen": {
+              "contentType": "heading"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
